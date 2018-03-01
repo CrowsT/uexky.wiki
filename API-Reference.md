@@ -5,13 +5,13 @@ api reference
 ## API规则
 
 * 采用 RestFul 风格 API
-* 使用四种 http 动作方法：GET，POST，PUT，DELETE。PUT不用于创建资源，并且可以局
-部更新资源
+* 使用四种 http 动作方法：GET，POST，PUT，DELETE。
+PUT不用于创建资源，并且可以局部更新资源
 * 对于 POST/PUT，request 使用的格式为：`application/x-www-form-urlencoded`,
 如果对应字段是数组，用 `,` 隔开
 * response 的格式均为 `application/json`
-* 使用 HTTP status code 表示结果是否成功。若成功返回，body中即为内容，不包含其他
-信息。若错误，则返回 `{"error": "error message"}`。
+* 使用 HTTP status code 表示结果是否成功。若成功返回，body中即为内容，
+不包含其他信息。若错误，则返回 `{"error": "error message"}`。
 * api 版本位于 url 之中，当前所有 url 均为 v1 版本，url 应该为：
 `https://<domain>/<prefix>/v1/<define-in-this-doc>`
 * 若 API 提供参数错误，返回 `400 Bad Request`
